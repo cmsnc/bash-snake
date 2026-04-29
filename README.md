@@ -14,3 +14,7 @@ Bash snake - терминальная игра "змейка", написанн�
 - `A` или стрелка влево - влево
 - `D` или стрелка вправо - вправо
 - `Q` - выход
+## Запуск
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/cmsnc/bash-snake/main/snake.sh)
+```
